@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hasibur Rahman</title>
+<meta name="description" content="Hasibur Rahman: iOS software engineer and security researcher in Dhaka, Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet and precise
+   IDEA an engineer's README: one calm column, facts only
+   PICTURE none; type and space carry it
+   COLOUR near-black ground, soft white ink, grey secondary, one blue for links
+   TYPE Inter throughout
+   LAYOUT one 680px column; dates beside entries on wide screens, above them on phones */
+:root{color-scheme:dark;--bg:#0a0a0c;--ink:#ececef;--mute:#86888f;--line:#1c1d22;--acc:#8cc8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:#3a3c44;text-underline-offset:3px;transition:text-decoration-color .15s,color .15s}
+a:hover{text-decoration-color:var(--acc);color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.col{max-width:680px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,10,12,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-top:env(safe-area-inset-top,0px)}
+nav .col{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+nav .me{font-weight:600;letter-spacing:.08em;text-decoration:none;font-size:15px}
+nav .links{display:flex;gap:2px}
+nav .links a{color:var(--mute);font-size:14px;padding:10px 8px;text-decoration:none}
+nav .links a:hover,nav .links a.on{color:var(--ink)}
+header{padding:clamp(64px,12vw,120px) 0 56px}
+h1{font-weight:600;font-size:clamp(36px,6vw,48px);line-height:1.1;letter-spacing:-.03em;margin:0 0 8px}
+.role{color:var(--mute);margin:0 0 24px;font-size:17px}
+.sum{margin:0 0 24px;color:#c7c8cd}
+.contacts{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px}
+.contacts button{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:#3a3c44;text-underline-offset:3px}
+.contacts button:hover{color:var(--acc);text-decoration-color:var(--acc)}
+section{padding:40px 0}
+h2{font-size:14px;font-weight:500;color:var(--mute);margin:0 0 20px}
+.item{display:grid;grid-template-columns:120px minmax(0,1fr);gap:2px 24px;margin-bottom:28px}
+.item:last-child{margin-bottom:0}
+.when{color:var(--mute);font-size:14px;white-space:nowrap;padding-top:2px;font-variant-numeric:tabular-nums}
+h3{font-size:16px;font-weight:600;margin:0;line-height:1.5}
+.sub{color:var(--mute);font-size:15px;margin:0}
+.item p.d{margin:6px 0 0;color:#c7c8cd}
+.plain{margin:0;color:#c7c8cd}
+.plain+.plain{margin-top:12px}
+footer{padding:48px 0 calc(48px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,10px);opacity:0;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;font-weight:500;transition:.2s;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+header,section{animation:up .5s ease-out both}
+section{animation-delay:.08s}
+@keyframes up{from{opacity:0;transform:translateY(6px)}}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:0}nav .links a{padding:10px 6px;font-size:13px}}
+@media(max-width:380px){nav .links a:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}header,section{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="col">
+  <a class="me" href="#top">HASIB</a>
+  <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<main class="col" id="top">
+<header>
+  <h1>Hasibur Rahman</h1>
+  <p class="role">iOS engineer and security researcher, Dhaka</p>
+  <p class="sum">I build smooth, fast native iOS apps at Brain Craft Ltd. and research usable security. My work on breaking CAPTCHAs is published in <i>Computers &amp; Security</i>.</p>
+  <div class="contacts">
+    <button type="button" class="copy">hamim4389@gmail.com</button>
+    <a href="https://github.com/hamim4389" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/hasibur4389" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<section id="work">
+  <h2>Work</h2>
+  <div class="item">
+    <span class="when">2025 – now</span>
+    <div><h3>Software Engineer</h3><p class="sub">Brain Craft Ltd.</p>
+    <p class="d">Sole iOS engineer on AI Vidify, an AI video app. Built one networking layer for 6+ AI APIs (OpenAI, Kling, Veo) shared across 3 apps.</p></div>
+  </div>
+  <div class="item">
+    <span class="when">2023 – 2025</span>
+    <div><h3>Jr. Software Engineer</h3><p class="sub">Brain Craft Ltd.</p>
+    <p class="d">Built the media gallery and picker for Edit Up and the full client UI for VPN for iPhone.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="item">
+    <span class="when">2025 – now</span>
+    <div><h3><a href="https://github.com/hamim4389" target="_blank" rel="noopener">MiniCut</a></h3>
+    <p class="d">An iOS video editor with a synced scrubbing timeline and MP4 export. SwiftUI, UIKit, AVFoundation.</p></div>
+  </div>
+  <div class="item">
+    <span class="when">2026</span>
+    <div><h3><a href="https://pypi.org/project/bengali-captcha/" target="_blank" rel="noopener">bengali-captcha</a></h3>
+    <p class="d">The first open-source Bengali CAPTCHA library on PyPI, with six security-tested variants.</p></div>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="item">
+    <span class="when">2024</span>
+    <div><h3><a href="https://doi.org/10.1016/j.cose.2024.103774" target="_blank" rel="noopener">Evaluating the security of CAPTCHAs utilized on Bangladeshi websites</a></h3>
+    <p class="sub">Computers &amp; Security, Elsevier (Q1)</p></div>
+  </div>
+  <div class="item">
+    <span class="when">2026</span>
+    <div><h3><a href="https://arxiv.org/abs/2606.29077" target="_blank" rel="noopener">A usable and secure Bengali CAPTCHA</a></h3>
+    <p class="sub">Computers &amp; Security, under review</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>About</h2>
+  <p class="plain">B.Sc. in Computer Science and Engineering from Shahjalal University of Science and Technology (2023).</p>
+  <p class="plain">I work mostly in Swift, SwiftUI, UIKit and AVFoundation, and in Python for research. I've solved 550+ competitive programming problems, won an inter-hall debate as Best Speaker, and like table tennis and ambigram art.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="plain">Open to iOS roles and research collaborations. Email <button type="button" class="copy" style="all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:#3a3c44;text-underline-offset:3px">hamim4389@gmail.com</button> or find me on <a href="https://www.linkedin.com/in/hasibur4389" target="_blank" rel="noopener">LinkedIn</a>.</p>
+</section>
+</main>
+
+<footer><div class="col">© <span id="yr"></span> Hasibur Rahman</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const email="hamim4389@gmail.com";
+const toast=document.getElementById("toast");
+let t;
+const show=m=>{toast.textContent=m;toast.classList.add("show");clearTimeout(t);t=setTimeout(()=>toast.classList.remove("show"),2000)};
+document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(email);show("Email copied")}catch(e){show(email)}}));
+document.getElementById("yr").textContent=new Date().getFullYear();
+const links=[...document.querySelectorAll("nav .links a")];
+const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute("href"));if(s)secObs.observe(s)});
+}
+</script>
+</body>
+</html>
